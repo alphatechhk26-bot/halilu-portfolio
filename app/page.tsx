@@ -4,7 +4,7 @@ import {
   SectionHeading,
 } from "./components/portfolio";
 
-const githubUrl = "https://github.com/alphatechhk26";
+const githubUrl = "https://github.com/alphatechhk26-bot";
 const phoneNumber = "+255718371908";
 const whatsappNumber = "255759223343";
 const emailAddress = "alphatech.hk26@gmail.com";
